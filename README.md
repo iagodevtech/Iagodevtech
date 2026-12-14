@@ -11,6 +11,8 @@
 
 </div>
 
+<p align="center"><img src="https://raw.githubusercontent.com/iagodevtech/Iagodevtech/readme/assets/terminal.svg" width="100%" alt="Terminal animado: quem é o Iago, os produtos da Cerne Labs, a stack e a missão" /></p>
+
 Desenvolvo sistemas sob medida para indústria, distribuição, comércio e escolas, do pedido à nota fiscal e do funil de vendas ao portal das famílias. Rio de Janeiro, Brasil.
 
 ## 🚀 O que estou construindo
@@ -21,6 +23,8 @@ Desenvolvo sistemas sob medida para indústria, distribuição, comércio e esco
 | 🤝 | **Cerne CRM** | Funil de vendas, propostas com aceite online, contratos, catálogo com formação de preço por NCM e tributos, follow-up automático e API REST. |
 | 🎓 | **Cerne Escola** | Matrícula, turmas, notas, frequência (inclusive por digital), mensalidades e o portal das famílias, com login por passkey. |
 | 🧭 | **Área do Cliente e Workspace** | Onde os clientes acompanham projeto, pendências, contratos e faturas, e onde a operação acontece: financeiro, metas, cobrança e e-mails automáticos. |
+
+<p align="center"><img src="https://raw.githubusercontent.com/iagodevtech/Iagodevtech/readme/assets/fluxo.svg" width="100%" alt="Fluxo animado do Cerne ERP: pedido, compras, produção, expedição, NF-e e SEFAZ, financeiro, com a Cerne IA ligada a todas as etapas" /></p>
 
 Os repositórios desses produtos são privados. Para ver funcionando, peça uma demonstração em [cernelabs.com.br](https://cernelabs.com.br).
 
@@ -39,6 +43,12 @@ Os repositórios desses produtos são privados. Para ver funcionando, peça uma 
 - **Segurança desde o início:** CSP restritiva, sessões seguras, limite de tentativas de login e segredos fora do código.
 
 ## 📈 Atividade
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iagodevtech/Iagodevtech/readme/profile-3d-contrib/profile-night-rainbow.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/iagodevtech/Iagodevtech/readme/profile-3d-contrib/profile-season-animate.svg">
+  <img width="100%" alt="Contribuições do último ano em 3D" src="https://raw.githubusercontent.com/iagodevtech/Iagodevtech/readme/profile-3d-contrib/profile-night-rainbow.svg" />
+</picture>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=iagodevtech&locale=pt_BR&theme=github-dark-blue&hide_border=true&ring=e5402a&fire=e5402a&currStreakLabel=e5402a&background=0d1117" height="170" alt="Sequência de contribuições" />
