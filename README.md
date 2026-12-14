@@ -1,33 +1,62 @@
-<h1>Iago Alves Medeiros</h1>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,55:7a1d12,100:e5402a&height=210&section=header&text=Iago%20Alves%20Medeiros&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Fundador%20da%20Cerne%20Labs&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Iago Alves Medeiros, fundador da Cerne Labs" />
 
-Fundador da **[Cerne Labs](https://cernelabs.com.br)**. Desenvolvo sistemas sob medida para indústria, distribuição, comércio e escolas: do pedido à nota fiscal, do funil de vendas ao portal das famílias.
+<div align="center">
 
-Rio de Janeiro, Brasil · [cernelabs.com.br](https://cernelabs.com.br) · [LinkedIn](https://www.linkedin.com/in/iago-alves-b502a518b/) · [iago.dev.tecnologia@gmail.com](mailto:iago.dev.tecnologia@gmail.com)
+<a href="https://cernelabs.com.br"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=E5402A&center=true&vCenter=true&width=640&lines=ERP+do+pedido+ao+caixa%2C+com+NF-e+e+SEFAZ;CRM+com+propostas+e+aceite+online;Gest%C3%A3o+escolar+com+passkey+e+portal+das+fam%C3%ADlias;IA+que+consulta+os+dados+e+executa+a%C3%A7%C3%B5es;Python+%C2%B7+FastAPI+%C2%B7+PostgreSQL+%C2%B7+Docker" alt="ERP, CRM, gestão escolar, IA e a stack da Cerne Labs" /></a>
 
-## O que estou construindo
+<a href="https://cernelabs.com.br"><img src="https://img.shields.io/badge/cernelabs.com.br-e5402a?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Site da Cerne Labs" /></a>
+<a href="https://www.linkedin.com/in/iago-alves-b502a518b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:iago.dev.tecnologia@gmail.com"><img src="https://img.shields.io/badge/E--mail-161b22?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
+<img src="https://komarev.com/ghpvc/?username=iagodevtech&label=visitas&color=e5402a&style=for-the-badge" alt="Visitas ao perfil" />
 
-| Produto | O que faz |
-|---|---|
-| **Cerne ERP** | Processos do pedido ao caixa: compras, importação, produção, expedição, financeiro e fiscal (NF-e, NFS-e nacional, SEFAZ), com assistente de IA e atendimento por WhatsApp. |
-| **Cerne CRM** | Funil de vendas, propostas com aceite online, contratos, catálogo com formação de preço por NCM e tributos, follow-up automático e API REST. |
-| **Cerne Escola** | Matrícula, turmas, notas, frequência (inclusive por digital), mensalidades e o portal das famílias, com login por passkey. |
-| **Área do Cliente e Workspace** | Onde os clientes da Cerne Labs acompanham projeto, pendências, contratos e faturas, e onde eu opero tudo isso: financeiro, metas, cobrança e e-mails automáticos. |
+</div>
+
+Desenvolvo sistemas sob medida para indústria, distribuição, comércio e escolas, do pedido à nota fiscal e do funil de vendas ao portal das famílias. Rio de Janeiro, Brasil.
+
+## 🚀 O que estou construindo
+
+| | Produto | O que faz |
+|:-:|---|---|
+| 🏭 | **Cerne ERP** | Processos do pedido ao caixa: compras, importação, produção, expedição, financeiro e fiscal (NF-e, NFS-e nacional, SEFAZ), com assistente de IA e atendimento por WhatsApp. |
+| 🤝 | **Cerne CRM** | Funil de vendas, propostas com aceite online, contratos, catálogo com formação de preço por NCM e tributos, follow-up automático e API REST. |
+| 🎓 | **Cerne Escola** | Matrícula, turmas, notas, frequência (inclusive por digital), mensalidades e o portal das famílias, com login por passkey. |
+| 🧭 | **Área do Cliente e Workspace** | Onde os clientes acompanham projeto, pendências, contratos e faturas, e onde a operação acontece: financeiro, metas, cobrança e e-mails automáticos. |
 
 Os repositórios desses produtos são privados. Para ver funcionando, peça uma demonstração em [cernelabs.com.br](https://cernelabs.com.br).
 
-## Como trabalho
+## 🧰 Stack
 
-- **Back-end em Python:** FastAPI, SQLAlchemy, Jinja2, testes com pytest em todos os produtos.
-- **Dados:** PostgreSQL (Supabase, com RLS, pg_cron e funções no banco) e SQLite.
-- **Infraestrutura:** Docker, Caddy e Oracle Cloud para os sistemas; Netlify e Cloudflare para o site.
-- **Integrações fiscais e de negócio:** NF-e, NFS-e (padrão nacional), SEFAZ, Pix, WhatsApp Cloud API e ERPs de terceiros por GraphQL.
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,fastapi,postgres,supabase,sqlite,docker,linux,githubactions,git&theme=dark" alt="Python, FastAPI, PostgreSQL, Supabase, SQLite, Docker, Linux, GitHub Actions, Git" /><br/>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,netlify,cloudflare,vscode&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, React, Netlify, Cloudflare, VS Code" />
+</p>
+
+- **Back-end:** Python, FastAPI, SQLAlchemy, Jinja2, testes com pytest em todos os produtos.
+- **Dados:** PostgreSQL no Supabase (RLS, pg_cron e funções no banco) e SQLite.
+- **Infraestrutura:** Docker e Caddy na Oracle Cloud; Netlify e Cloudflare para o site.
+- **Integrações:** NF-e, NFS-e (padrão nacional), SEFAZ, Pix, WhatsApp Cloud API e ERPs de terceiros por GraphQL.
 - **IA no produto:** assistentes com Claude que consultam os dados do sistema e executam ações com permissão.
-- **Segurança desde o início:** cabeçalhos e CSP restritiva, sessões seguras, limite de tentativas de login, segredos fora do código.
+- **Segurança desde o início:** CSP restritiva, sessões seguras, limite de tentativas de login e segredos fora do código.
 
-## Projetos abertos
+## 📈 Atividade
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=iagodevtech&locale=pt_BR&theme=github-dark-blue&hide_border=true&ring=e5402a&fire=e5402a&currStreakLabel=e5402a&background=0d1117" height="170" alt="Sequência de contribuições" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=iagodevtech&theme=github_dark" height="170" alt="Resumo das contribuições" />
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iagodevtech/Iagodevtech/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/iagodevtech/Iagodevtech/output/github-contribution-grid-snake.svg">
+  <img width="100%" alt="Cobra percorrendo o gráfico de contribuições" src="https://raw.githubusercontent.com/iagodevtech/Iagodevtech/output/github-contribution-grid-snake.svg" />
+</picture>
+
+## 🔓 Projetos abertos
 
 - [Tareffy](https://github.com/iagodevtech/Tareffy): gerenciador de tarefas com arrastar e soltar ([ver online](https://iagodevtech.github.io/Tareffy/)).
 - [iago-portfolio](https://github.com/iagodevtech/iago-portfolio): portfólio com curtidas gravadas no Supabase.
 - [ecomify](https://github.com/iagodevtech/ecomify): loja virtual em TypeScript.
 
 Formado em Análise e Desenvolvimento de Sistemas.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:e5402a,45:7a1d12,100:0d1117&height=110&section=footer" width="100%" alt="" />
