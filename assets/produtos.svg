@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="470" viewBox="0 0 900 470" role="img" aria-label="Produtos da Cerne Labs: Cerne ERP, Cerne CRM, Cerne Escola e Área do Cliente">
+<style>
+.f{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.m{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}
+@keyframes corre{to{stroke-dashoffset:-1288}}
+@keyframes entra{0%{opacity:0;transform:translateX(-10px)}6%,92%{opacity:1;transform:translateX(0)}100%{opacity:0}}
+@keyframes risca{0%{stroke-dashoffset:24}6%,92%{stroke-dashoffset:0}100%{stroke-dashoffset:24}}
+@keyframes flutua{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes brilho{0%,100%{opacity:.10}50%{opacity:.22}}
+</style>
+<g>
+<rect x="12" y="12" width="432" height="212" rx="16" fill="#0d1117" stroke="#30363d"/>
+<rect x="12" y="12" width="432" height="212" rx="16" fill="#e5402a" style="animation:brilho 4s 0.0s ease-in-out infinite;opacity:.1"/>
+<rect x="12" y="12" width="432" height="212" rx="16" fill="none" stroke="#e5402a" stroke-width="2.2" stroke-dasharray="160 1128" stroke-linecap="round" style="animation:corre 6s linear infinite"/>
+<g style="animation:flutua 3s 0.0s ease-in-out infinite"><circle cx="54" cy="56" r="24" fill="#e5402a" fill-opacity=".16" stroke="#e5402a" stroke-opacity=".6"/><text x="54" y="64" text-anchor="middle" font-size="22">🏭</text></g>
+<text x="92" y="54" class="f" font-size="21" font-weight="800" fill="#ffffff">Cerne ERP</text>
+<text x="92" y="75" class="m" font-size="12.5" fill="#e5402a" letter-spacing="1">DO PEDIDO AO CAIXA</text>
+<g style="animation:entra 12s 0.00s ease-out infinite;opacity:0"><path d="M42 107 l5 5 l9 -10" stroke="#e5402a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="24" style="animation:risca 12s 0.15s ease-out infinite;stroke-dashoffset:24"/><text x="68" y="112" class="f" font-size="15" fill="#e6edf3">Compras, produção e expedição</text></g>
+<g style="animation:entra 12s 0.35s ease-out infinite;opacity:0"><path d="M42 135 l5 5 l9 -10" stroke="#e5402a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="24" style="animation:risca 12s 0.50s ease-out infinite;stroke-dashoffset:24"/><text x="68" y="140" class="f" font-size="15" fill="#e6edf3">NF-e, NFS-e nacional e SEFAZ</text></g>
+<g style="animation:entra 12s 0.70s ease-out infinite;opacity:0"><path d="M42 163 l5 5 l9 -10" stroke="#e5402a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="24" style="animation:risca 12s 0.85s ease-out infinite;stroke-dashoffset:24"/><text x="68" y="168" class="f" font-size="15" fill="#e6edf3">Financeiro e conciliação</text></g>
+<g style="animation:entra 12s 1.05s ease-out infinite;opacity:0"><path d="M42 191 l5 5 l9 -10" stroke="#e5402a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="24" style="animation:risca 12s 1.20s ease-out infinite;stroke-dashoffset:24"/><text x="68" y="196" class="f" font-size="15" fill="#e6edf3">Assistente de IA e WhatsApp</text></g>
+</g>
+<g>
+<rect x="456" y="12" width="432" height="212" rx="16" fill="#0d1117" stroke="#30363d"/>
+<rect x="456" y="12" width="432" height="212" rx="16" fill="#58a6ff" style="animation:brilho 4s 0.7s ease-in-out infinite;opacity:.1"/>
+<rect x="456" y="12" width="432" height="212" rx="16" fill="none" stroke="#58a6ff" stroke-width="2.2" stroke-dasharray="160 1128" stroke-linecap="round" style="animation:corre 7s linear infinite"/>
+<g style="animation:flutua 3s 0.4s ease-in-out infinite"><circle cx="498" cy="56" r="24" fill="#58a6ff" fill-opacity=".16" stroke="#58a6ff" stroke-opacity=".6"/><text x="498" y="64" text-anchor="middle" font-size="22">🤝</text></g>
+<text x="536" y="54" class="f" font-size="21" font-weight="800" fill="#ffffff">Cerne CRM</text>
+<text x="536" y="75" class="m" font-size="12.5" fill="#58a6ff" letter-spacing="1">DO CONTATO AO CONTRATO</text>
+<g style="animation:entra 12s 0.50s ease-out infinite;opacity:0"><path d="M486 107 l5 5 l9 -10" stroke="#58a6ff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="24" style="animation:risca 12s 0.65s ease-out infinite;stroke-dashoffset:24"/><text x="512" y="112" class="f" font-size="15" fill="#e6edf3">Funil de vendas</text></g>
+<g style="animation:entra 12s 0.85s ease-out infinite;opacity:0"><path d="M486 135 l5 5 l9 -10" stroke="#58a6ff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="24" style="animation:risca 12s 1.00s ease-out infinite;stroke-dashoffset:24"/><text x="512" y="140" class="f" font-size="15" fill="#e6edf3">Propostas com aceite online</text></g>
+<g style="animation:entra 12s 1.20s ease-out infinite;opacity:0"><path d="M486 163 l5 5 l9 -10" stroke="#58a6ff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="24" style="animation:risca 12s 1.35s ease-out infinite;stroke-dashoffset:24"/><text x="512" y="168" class="f" font-size="15" fill="#e6edf3">Preço por NCM e tributos</text></g>
+<g style="animation:entra 12s 1.55s ease-out infinite;opacity:0"><path d="M486 191 l5 5 l9 -10" stroke="#58a6ff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="24" style="animation:risca 12s 1.70s ease-out infinite;stroke-dashoffset:24"/><text x="512" y="196" class="f" font-size="15" fill="#e6edf3">Follow-up automático e API</text></g>
+</g>
+<g>
+<rect x="12" y="246" width="432" height="212" rx="16" fill="#0d1117" stroke="#30363d"/>
+<rect x="12" y="246" width="432" height="212" rx="16" fill="#3fb950" style="animation:brilho 4s 1.4s ease-in-out infinite;opacity:.1"/>
+<rect x="12" y="246" width="432" height="212" rx="16" fill="none" stroke="#3fb950" stroke-width="2.2" stroke-dasharray="160 1128" stroke-linecap="round" style="animation:corre 8s linear infinite"/>
+<g style="animation:flutua 3s 0.8s ease-in-out infinite"><circle cx="54" cy="290" r="24" fill="#3fb950" fill-opacity=".16" stroke="#3fb950" stroke-opacity=".6"/><text x="54" y="298" text-anchor="middle" font-size="22">🎓</text></g>
+<text x="92" y="288" class="f" font-size="21" font-weight="800" fill="#ffffff">Cerne Escola</text>
+<text x="92" y="309" class="m" font-size="12.5" fill="#3fb950" letter-spacing="1">DA MATRÍCULA AO BOLETIM</text>
+<g style="animation:entra 12s 1.00s ease-out infinite;opacity:0"><path d="M42 341 l5 5 l9 -10" stroke="#3fb950" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="24" style="animation:risca 12s 1.15s ease-out infinite;stroke-dashoffset:24"/><text x="68" y="346" class="f" font-size="15" fill="#e6edf3">Matrícula e turmas</text></g>
+<g style="animation:entra 12s 1.35s ease-out infinite;opacity:0"><path d="M42 369 l5 5 l9 -10" stroke="#3fb950" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="24" style="animation:risca 12s 1.50s ease-out infinite;stroke-dashoffset:24"/><text x="68" y="374" class="f" font-size="15" fill="#e6edf3">Notas e frequência por digital</text></g>
+<g style="animation:entra 12s 1.70s ease-out infinite;opacity:0"><path d="M42 397 l5 5 l9 -10" stroke="#3fb950" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="24" style="animation:risca 12s 1.85s ease-out infinite;stroke-dashoffset:24"/><text x="68" y="402" class="f" font-size="15" fill="#e6edf3">Mensalidades</text></g>
+<g style="animation:entra 12s 2.05s ease-out infinite;opacity:0"><path d="M42 425 l5 5 l9 -10" stroke="#3fb950" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="24" style="animation:risca 12s 2.20s ease-out infinite;stroke-dashoffset:24"/><text x="68" y="430" class="f" font-size="15" fill="#e6edf3">Portal das famílias com passkey</text></g>
+</g>
+<g>
+<rect x="456" y="246" width="432" height="212" rx="16" fill="#0d1117" stroke="#30363d"/>
+<rect x="456" y="246" width="432" height="212" rx="16" fill="#a371f7" style="animation:brilho 4s 2.1s ease-in-out infinite;opacity:.1"/>
+<rect x="456" y="246" width="432" height="212" rx="16" fill="none" stroke="#a371f7" stroke-width="2.2" stroke-dasharray="160 1128" stroke-linecap="round" style="animation:corre 9s linear infinite"/>
+<g style="animation:flutua 3s 1.2s ease-in-out infinite"><circle cx="498" cy="290" r="24" fill="#a371f7" fill-opacity=".16" stroke="#a371f7" stroke-opacity=".6"/><text x="498" y="298" text-anchor="middle" font-size="22">🧭</text></g>
+<text x="536" y="288" class="f" font-size="21" font-weight="800" fill="#ffffff">Área do Cliente</text>
+<text x="536" y="309" class="m" font-size="12.5" fill="#a371f7" letter-spacing="1">DO PROJETO À FATURA</text>
+<g style="animation:entra 12s 1.50s ease-out infinite;opacity:0"><path d="M486 341 l5 5 l9 -10" stroke="#a371f7" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="24" style="animation:risca 12s 1.65s ease-out infinite;stroke-dashoffset:24"/><text x="512" y="346" class="f" font-size="15" fill="#e6edf3">Projeto e pendências</text></g>
+<g style="animation:entra 12s 1.85s ease-out infinite;opacity:0"><path d="M486 369 l5 5 l9 -10" stroke="#a371f7" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="24" style="animation:risca 12s 2.00s ease-out infinite;stroke-dashoffset:24"/><text x="512" y="374" class="f" font-size="15" fill="#e6edf3">Contratos e faturas</text></g>
+<g style="animation:entra 12s 2.20s ease-out infinite;opacity:0"><path d="M486 397 l5 5 l9 -10" stroke="#a371f7" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="24" style="animation:risca 12s 2.35s ease-out infinite;stroke-dashoffset:24"/><text x="512" y="402" class="f" font-size="15" fill="#e6edf3">Metas e financeiro</text></g>
+<g style="animation:entra 12s 2.55s ease-out infinite;opacity:0"><path d="M486 425 l5 5 l9 -10" stroke="#a371f7" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="24" style="animation:risca 12s 2.70s ease-out infinite;stroke-dashoffset:24"/><text x="512" y="430" class="f" font-size="15" fill="#e6edf3">Cobrança e e-mails automáticos</text></g>
+</g>
+</svg>
