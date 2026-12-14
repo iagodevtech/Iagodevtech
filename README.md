@@ -31,6 +31,8 @@ Desenvolvo sistemas sob medida para indústria, distribuição, comércio e esco
 
 </details>
 
+<p align="center"><img src="https://raw.githubusercontent.com/iagodevtech/Iagodevtech/readme/assets/numeros.svg" width="100%" alt="Em números: 475 mil linhas de Python, 4.730 testes automatizados, 1.292 rotas de API e 324 telas nos produtos da Cerne" /></p>
+
 <p align="center"><img src="https://raw.githubusercontent.com/iagodevtech/Iagodevtech/readme/assets/fluxo.svg" width="100%" alt="Fluxo animado do Cerne ERP: pedido, compras, produção, expedição, NF-e e SEFAZ, financeiro, com a Cerne IA ligada a todas as etapas" /></p>
 
 Os repositórios desses produtos são privados. Para ver funcionando, peça uma demonstração em [cernelabs.com.br](https://cernelabs.com.br).
