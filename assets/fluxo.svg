@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="330" viewBox="0 0 860 330" role="img" aria-label="Fluxo animado do Cerne ERP: pedido, compras, produção, expedição, NF-e e SEFAZ, financeiro, com a Cerne IA ligada a todas as etapas">
+<style>
+.t{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13.5px;fill:#e6edf3}
+.s{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:12px;fill:#8b949e}
+.halo{opacity:0}
+@keyframes halo{0%,100%{opacity:0}8%,22%{opacity:1}35%{opacity:0}}
+@keyframes acende{0%,100%{transform:translateY(0)}12%{transform:translateY(-3px)}30%{transform:translateY(0)}}
+@keyframes corre{to{stroke-dashoffset:-20}}
+@keyframes pulso{0%{transform:scale(.8);opacity:.9}100%{transform:scale(1.6);opacity:0}}
+</style>
+<rect x="1" y="1" width="858" height="328" rx="16" fill="#0d1117" stroke="#21262d"/>
+<text x="24" y="28" class="s" style="letter-spacing:.12em">CERNE ERP · DO PEDIDO AO CAIXA</text>
+<path d="M85.0 78.0 H775.0" stroke="#30363d" stroke-width="2" stroke-dasharray="4 6" fill="none" style="animation:corre 1.2s linear infinite"/>
+<circle r="5" fill="#e5402a"><animateMotion dur="5.4s" begin="3.6s" repeatCount="indefinite" path="M85.0 78.0 H775.0"/></circle><circle r="11" fill="#e5402a" opacity=".18"><animateMotion dur="5.4s" begin="3.6s" repeatCount="indefinite" path="M85.0 78.0 H775.0"/></circle>
+<circle r="5" fill="#e5402a"><animateMotion dur="5.4s" begin="1.8s" repeatCount="indefinite" path="M85.0 78.0 H775.0"/></circle><circle r="11" fill="#e5402a" opacity=".18"><animateMotion dur="5.4s" begin="1.8s" repeatCount="indefinite" path="M85.0 78.0 H775.0"/></circle>
+<circle r="5" fill="#e5402a"><animateMotion dur="5.4s" begin="0.0s" repeatCount="indefinite" path="M85.0 78.0 H775.0"/></circle><circle r="11" fill="#e5402a" opacity=".18"><animateMotion dur="5.4s" begin="0.0s" repeatCount="indefinite" path="M85.0 78.0 H775.0"/></circle>
+<g style="animation:acende 5.4s 0.00s ease-in-out infinite"><rect x="26.0" y="46" width="118" height="64" rx="12" fill="#161b22" stroke="#30363d"/><rect class="halo" x="26.0" y="46" width="118" height="64" rx="12" fill="none" stroke="#e5402a" stroke-width="2" style="animation:halo 5.4s 0.00s ease-in-out infinite"/><text x="85.0" y="73" text-anchor="middle" style="font-size:18px">🛒</text><text x="85.0" y="96" text-anchor="middle" class="t">Pedido</text></g>
+<g style="animation:acende 5.4s 0.45s ease-in-out infinite"><rect x="164.0" y="46" width="118" height="64" rx="12" fill="#161b22" stroke="#30363d"/><rect class="halo" x="164.0" y="46" width="118" height="64" rx="12" fill="none" stroke="#e5402a" stroke-width="2" style="animation:halo 5.4s 0.45s ease-in-out infinite"/><text x="223.0" y="73" text-anchor="middle" style="font-size:18px">📦</text><text x="223.0" y="96" text-anchor="middle" class="t">Compras</text></g>
+<g style="animation:acende 5.4s 0.90s ease-in-out infinite"><rect x="302.0" y="46" width="118" height="64" rx="12" fill="#161b22" stroke="#30363d"/><rect class="halo" x="302.0" y="46" width="118" height="64" rx="12" fill="none" stroke="#e5402a" stroke-width="2" style="animation:halo 5.4s 0.90s ease-in-out infinite"/><text x="361.0" y="73" text-anchor="middle" style="font-size:18px">🏭</text><text x="361.0" y="96" text-anchor="middle" class="t">Produção</text></g>
+<g style="animation:acende 5.4s 1.35s ease-in-out infinite"><rect x="440.0" y="46" width="118" height="64" rx="12" fill="#161b22" stroke="#30363d"/><rect class="halo" x="440.0" y="46" width="118" height="64" rx="12" fill="none" stroke="#e5402a" stroke-width="2" style="animation:halo 5.4s 1.35s ease-in-out infinite"/><text x="499.0" y="73" text-anchor="middle" style="font-size:18px">🚚</text><text x="499.0" y="96" text-anchor="middle" class="t">Expedição</text></g>
+<g style="animation:acende 5.4s 1.80s ease-in-out infinite"><rect x="578.0" y="46" width="118" height="64" rx="12" fill="#161b22" stroke="#30363d"/><rect class="halo" x="578.0" y="46" width="118" height="64" rx="12" fill="none" stroke="#e5402a" stroke-width="2" style="animation:halo 5.4s 1.80s ease-in-out infinite"/><text x="637.0" y="73" text-anchor="middle" style="font-size:18px">🧾</text><text x="637.0" y="96" text-anchor="middle" class="t">NF-e · SEFAZ</text></g>
+<g style="animation:acende 5.4s 2.25s ease-in-out infinite"><rect x="716.0" y="46" width="118" height="64" rx="12" fill="#161b22" stroke="#30363d"/><rect class="halo" x="716.0" y="46" width="118" height="64" rx="12" fill="none" stroke="#e5402a" stroke-width="2" style="animation:halo 5.4s 2.25s ease-in-out infinite"/><text x="775.0" y="73" text-anchor="middle" style="font-size:18px">💰</text><text x="775.0" y="96" text-anchor="middle" class="t">Financeiro</text></g>
+<path d="M430.0 208 C430.0 156 85.0 160 85.0 110" stroke="#30363d" stroke-width="1.4" fill="none"/>
+<circle r="3.2" fill="#58a6ff"><animateMotion dur="2.6s" begin="0.00s" repeatCount="indefinite" path="M430.0 208 C430.0 156 85.0 160 85.0 110"/></circle>
+<path d="M430.0 208 C430.0 156 223.0 160 223.0 110" stroke="#30363d" stroke-width="1.4" fill="none"/>
+<circle r="3.2" fill="#58a6ff"><animateMotion dur="2.6s" begin="0.37s" repeatCount="indefinite" path="M430.0 208 C430.0 156 223.0 160 223.0 110"/></circle>
+<path d="M430.0 208 C430.0 156 361.0 160 361.0 110" stroke="#30363d" stroke-width="1.4" fill="none"/>
+<circle r="3.2" fill="#58a6ff"><animateMotion dur="2.6s" begin="0.74s" repeatCount="indefinite" path="M430.0 208 C430.0 156 361.0 160 361.0 110"/></circle>
+<path d="M430.0 208 C430.0 156 499.0 160 499.0 110" stroke="#30363d" stroke-width="1.4" fill="none"/>
+<circle r="3.2" fill="#58a6ff"><animateMotion dur="2.6s" begin="1.11s" repeatCount="indefinite" path="M430.0 208 C430.0 156 499.0 160 499.0 110"/></circle>
+<path d="M430.0 208 C430.0 156 637.0 160 637.0 110" stroke="#30363d" stroke-width="1.4" fill="none"/>
+<circle r="3.2" fill="#58a6ff"><animateMotion dur="2.6s" begin="1.48s" repeatCount="indefinite" path="M430.0 208 C430.0 156 637.0 160 637.0 110"/></circle>
+<path d="M430.0 208 C430.0 156 775.0 160 775.0 110" stroke="#30363d" stroke-width="1.4" fill="none"/>
+<circle r="3.2" fill="#58a6ff"><animateMotion dur="2.6s" begin="1.85s" repeatCount="indefinite" path="M430.0 208 C430.0 156 775.0 160 775.0 110"/></circle>
+<circle cx="430.0" cy="236" r="40" fill="none" stroke="#e5402a" stroke-width="1.5" style="transform-origin:430.0px 236px;animation:pulso 2.6s ease-out infinite"/><circle cx="430.0" cy="236" r="30" fill="#161b22" stroke="#e5402a" stroke-width="2"/><text x="430.0" y="242" text-anchor="middle" style="font-size:22px">✦</text><text x="430.0" y="292" text-anchor="middle" class="t" style="font-weight:600">Cerne IA</text><text x="430.0" y="311" text-anchor="middle" class="s">consulta os dados de cada etapa e executa ações com permissão</text>
+</svg>
