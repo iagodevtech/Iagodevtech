@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,55:7a1d12,100:e5402a&height=210&section=header&text=Iago%20Alves%20Medeiros&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Fundador%20da%20Cerne%20Labs&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Iago Alves Medeiros, fundador da Cerne Labs" />
+<a href="https://cernelabs.com.br"><img src="https://raw.githubusercontent.com/iagodevtech/Iagodevtech/readme/assets/hero.svg" width="100%" alt="Iago Alves Medeiros, fundador da Cerne Labs: ERP, CRM e gestão escolar com IA" /></a>
 
 <div align="center">
 
@@ -29,6 +29,8 @@ Desenvolvo sistemas sob medida para indústria, distribuição, comércio e esco
 Os repositórios desses produtos são privados. Para ver funcionando, peça uma demonstração em [cernelabs.com.br](https://cernelabs.com.br).
 
 ## 🧰 Stack
+
+<p align="center"><img src="https://raw.githubusercontent.com/iagodevtech/Iagodevtech/readme/assets/orbita.svg" width="100%" alt="A stack em órbita da Cerne Labs: back-end, dados e infraestrutura, integrações e IA" /></p>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,fastapi,postgres,supabase,sqlite,docker,linux,githubactions,git&theme=dark" alt="Python, FastAPI, PostgreSQL, Supabase, SQLite, Docker, Linux, GitHub Actions, Git" /><br/>
@@ -61,6 +63,12 @@ Os repositórios desses produtos são privados. Para ver funcionando, peça uma 
   <img width="100%" alt="Cobra percorrendo o gráfico de contribuições" src="https://raw.githubusercontent.com/iagodevtech/Iagodevtech/output/github-contribution-grid-snake.svg" />
 </picture>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iagodevtech/Iagodevtech/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/iagodevtech/Iagodevtech/output/pacman-contribution-graph.svg">
+  <img width="100%" alt="Pac-Man comendo o gráfico de contribuições" src="https://raw.githubusercontent.com/iagodevtech/Iagodevtech/output/pacman-contribution-graph.svg" />
+</picture>
+
 ## 🔓 Projetos abertos
 
 - [Tareffy](https://github.com/iagodevtech/Tareffy): gerenciador de tarefas com arrastar e soltar ([ver online](https://iagodevtech.github.io/Tareffy/)).
@@ -69,4 +77,4 @@ Os repositórios desses produtos são privados. Para ver funcionando, peça uma 
 
 Formado em Análise e Desenvolvimento de Sistemas.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:e5402a,45:7a1d12,100:0d1117&height=110&section=footer" width="100%" alt="" />
+<a href="https://cernelabs.com.br"><img src="https://raw.githubusercontent.com/iagodevtech/Iagodevtech/readme/assets/rodape.svg" width="100%" alt="Vamos construir algo juntos? cernelabs.com.br" /></a>
