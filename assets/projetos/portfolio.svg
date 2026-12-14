@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="iago-portfolio: portfólio em React com curtidas gravadas no Supabase">
+<defs>
+<linearGradient id="fd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07090d"/><stop offset="1" stop-color="#0d1117"/></linearGradient>
+<radialGradient id="gl" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ff4d6d" stop-opacity=".35"/><stop offset="1" stop-color="#ff4d6d" stop-opacity="0"/></radialGradient>
+<linearGradient id="tt" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#ff4d6d"/><stop offset="1" stop-color="#ffb703"/>
+<animateTransform attributeName="gradientTransform" type="translate" values="-.4 0;.4 0;-.4 0" dur="8s" repeatCount="indefinite"/></linearGradient>
+<pattern id="pt" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#ffffff" opacity=".07"/></pattern>
+<clipPath id="cl"><rect width="1200" height="300" rx="18"/></clipPath>
+</defs>
+<style>
+.f{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.m{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}
+@keyframes sobe{0%{opacity:0;transform:translateY(12px)}100%{opacity:1;transform:translateY(0)}}
+@keyframes flut{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes res{0%,100%{opacity:.5}50%{opacity:1}}
+.e{opacity:0;animation:sobe .8s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes bate{0%,100%{transform:scale(1)}10%{transform:scale(1.25)}20%{transform:scale(.95)}30%{transform:scale(1.08)}}
+@keyframes voa{0%{opacity:0;transform:translate(0,0) scale(.6)}15%{opacity:1}100%{opacity:0;transform:translate(var(--dx),-170px) scale(1.1)}}
+@keyframes mais{0%,8%{opacity:0;transform:translateY(0)}18%{opacity:1}45%,100%{opacity:0;transform:translateY(-30px)}}
+</style>
+<g clip-path="url(#cl)"><rect width="1200" height="300" fill="url(#fd)"/><rect width="1200" height="300" fill="url(#pt)"/>
+<circle cx="880" cy="150" r="260" fill="url(#gl)" style="animation:res 5s ease-in-out infinite"/>
+<g class="e" style="animation-delay:.1s"><text x="60" y="78" class="m" font-size="14" fill="#ff4d6d" letter-spacing="3">PROJETO ABERTO · NO AR</text></g>
+<g class="e" style="animation-delay:.3s"><text x="58" y="146" class="f" font-size="62" font-weight="800" fill="url(#tt)">iago-portfolio</text></g>
+<g class="e" style="animation-delay:.55s"><text x="60" y="186" class="f" font-size="21" fill="#c9d1d9">Portfólio com curtidas em tempo real no Supabase</text></g>
+<g class="e" style="animation-delay:0.80s"><rect x="60" y="212" width="68" height="26" rx="13" fill="#ff4d6d" fill-opacity=".1" stroke="#ff4d6d" stroke-opacity=".55"/><text x="94" y="230" text-anchor="middle" class="m" font-size="13" fill="#e6edf3">React</text></g>
+<g class="e" style="animation-delay:0.90s"><rect x="137.0" y="212" width="110" height="26" rx="13" fill="#ff4d6d" fill-opacity=".1" stroke="#ff4d6d" stroke-opacity=".55"/><text x="192" y="230" text-anchor="middle" class="m" font-size="13" fill="#e6edf3">TypeScript</text></g>
+<g class="e" style="animation-delay:1.00s"><rect x="256.0" y="212" width="60" height="26" rx="13" fill="#ff4d6d" fill-opacity=".1" stroke="#ff4d6d" stroke-opacity=".55"/><text x="286" y="230" text-anchor="middle" class="m" font-size="13" fill="#e6edf3">Vite</text></g>
+<g class="e" style="animation-delay:1.10s"><rect x="324.6" y="212" width="93" height="26" rx="13" fill="#ff4d6d" fill-opacity=".1" stroke="#ff4d6d" stroke-opacity=".55"/><text x="371" y="230" text-anchor="middle" class="m" font-size="13" fill="#e6edf3">Supabase</text></g>
+<rect x="700" y="40" width="360" height="220" rx="14" fill="#161b22" stroke="#30363d"/><path d="M700 54 a14 14 0 0 1 14 -14 H1046 a14 14 0 0 1 14 14 V66 H700 Z" fill="#21262d"/>
+<circle cx="718" cy="53" r="5" fill="#ff5f57"/>
+<circle cx="734" cy="53" r="5" fill="#febc2e"/>
+<circle cx="750" cy="53" r="5" fill="#28c840"/>
+<rect x="780" y="45" width="200" height="16" rx="8" fill="#0d1117"/><text x="880" y="57" text-anchor="middle" class="m" font-size="10" fill="#8b949e">iagodevtech.github.io</text>
+<circle cx="760" cy="112" r="24" fill="#30363d"/><rect x="796" y="98" width="140" height="10" rx="5" fill="#30363d"/><rect x="796" y="116" width="96" height="8" rx="4" fill="#21262d"/>
+<rect x="722" y="152" width="100" height="62" rx="8" fill="#0d1117" stroke="#30363d"/>
+<rect x="834" y="152" width="100" height="62" rx="8" fill="#0d1117" stroke="#30363d"/>
+<rect x="946" y="152" width="100" height="62" rx="8" fill="#0d1117" stroke="#30363d"/>
+<g transform="translate(1024 214)"><g style="animation:bate 2.4s ease-in-out infinite"><circle cx="-14" cy="10" r="26" fill="#ff4d6d" fill-opacity=".15" stroke="#ff4d6d" stroke-opacity=".6"/><path d="M0 6 C0 -2 -10 -6 -14 0 C-18 -6 -28 -2 -28 6 C-28 14 -14 22 -14 26 C-14 22 0 14 0 6 Z" fill="#ff4d6d"/></g></g>
+<g transform="translate(1008 200)"><g style="animation:voa 3.8s 0.00s ease-out infinite;opacity:0;--dx:-21px"><path d="M0 6 C0 -2 -10 -6 -14 0 C-18 -6 -28 -2 -28 6 C-28 14 -14 22 -14 26 C-14 22 0 14 0 6 Z" transform="scale(0.69)" fill="#ff8fa3"/></g></g>
+<g transform="translate(1011 200)"><g style="animation:voa 3.8s 0.42s ease-out infinite;opacity:0;--dx:-2px"><path d="M0 6 C0 -2 -10 -6 -14 0 C-18 -6 -28 -2 -28 6 C-28 14 -14 22 -14 26 C-14 22 0 14 0 6 Z" transform="scale(0.71)" fill="#ffb703"/></g></g>
+<g transform="translate(1016 200)"><g style="animation:voa 3.8s 0.84s ease-out infinite;opacity:0;--dx:-19px"><path d="M0 6 C0 -2 -10 -6 -14 0 C-18 -6 -28 -2 -28 6 C-28 14 -14 22 -14 26 C-14 22 0 14 0 6 Z" transform="scale(0.56)" fill="#ffb703"/></g></g>
+<g transform="translate(1009 200)"><g style="animation:voa 3.8s 1.26s ease-out infinite;opacity:0;--dx:3px"><path d="M0 6 C0 -2 -10 -6 -14 0 C-18 -6 -28 -2 -28 6 C-28 14 -14 22 -14 26 C-14 22 0 14 0 6 Z" transform="scale(0.70)" fill="#ff4d6d"/></g></g>
+<g transform="translate(1015 200)"><g style="animation:voa 3.8s 1.68s ease-out infinite;opacity:0;--dx:-21px"><path d="M0 6 C0 -2 -10 -6 -14 0 C-18 -6 -28 -2 -28 6 C-28 14 -14 22 -14 26 C-14 22 0 14 0 6 Z" transform="scale(0.52)" fill="#ffb703"/></g></g>
+<g transform="translate(1005 200)"><g style="animation:voa 3.8s 2.10s ease-out infinite;opacity:0;--dx:19px"><path d="M0 6 C0 -2 -10 -6 -14 0 C-18 -6 -28 -2 -28 6 C-28 14 -14 22 -14 26 C-14 22 0 14 0 6 Z" transform="scale(0.75)" fill="#ff8fa3"/></g></g>
+<g transform="translate(1014 200)"><g style="animation:voa 3.8s 2.52s ease-out infinite;opacity:0;--dx:-37px"><path d="M0 6 C0 -2 -10 -6 -14 0 C-18 -6 -28 -2 -28 6 C-28 14 -14 22 -14 26 C-14 22 0 14 0 6 Z" transform="scale(0.80)" fill="#ffb703"/></g></g>
+<g transform="translate(1015 200)"><g style="animation:voa 3.8s 2.94s ease-out infinite;opacity:0;--dx:-2px"><path d="M0 6 C0 -2 -10 -6 -14 0 C-18 -6 -28 -2 -28 6 C-28 14 -14 22 -14 26 C-14 22 0 14 0 6 Z" transform="scale(0.77)" fill="#ff8fa3"/></g></g>
+<g transform="translate(1013 200)"><g style="animation:voa 3.8s 3.36s ease-out infinite;opacity:0;--dx:23px"><path d="M0 6 C0 -2 -10 -6 -14 0 C-18 -6 -28 -2 -28 6 C-28 14 -14 22 -14 26 C-14 22 0 14 0 6 Z" transform="scale(0.64)" fill="#ff8fa3"/></g></g>
+<g style="animation:mais 2.4s ease-out infinite;opacity:0"><text x="960" y="190" class="m" font-size="16" font-weight="800" fill="#ffb703">+1</text></g>
+</g><rect x=".75" y=".75" width="1198.5" height="298.5" rx="18" fill="none" stroke="#30363d" stroke-width="1.5"/></svg>

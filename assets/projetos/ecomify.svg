@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Ecomify: loja virtual em Next.js com Supabase, Stripe e app mobile">
+<defs>
+<linearGradient id="fd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07090d"/><stop offset="1" stop-color="#0d1117"/></linearGradient>
+<radialGradient id="gl" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#22d3ee" stop-opacity=".35"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+<linearGradient id="tt" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#22d3ee"/><stop offset="1" stop-color="#a855f7"/>
+<animateTransform attributeName="gradientTransform" type="translate" values="-.4 0;.4 0;-.4 0" dur="8s" repeatCount="indefinite"/></linearGradient>
+<pattern id="pt" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#ffffff" opacity=".07"/></pattern>
+<clipPath id="cl"><rect width="1200" height="300" rx="18"/></clipPath>
+</defs>
+<style>
+.f{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.m{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}
+@keyframes sobe{0%{opacity:0;transform:translateY(12px)}100%{opacity:1;transform:translateY(0)}}
+@keyframes flut{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes res{0%,100%{opacity:.5}50%{opacity:1}}
+.e{opacity:0;animation:sobe .8s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes chacoalha{0%,100%{transform:rotate(0)}5%{transform:rotate(-8deg)}10%{transform:rotate(6deg)}15%{transform:rotate(0)}}
+@keyframes vai0{0%,0%{opacity:0;transform:translate(0,0) scale(1)}2%{opacity:1}12%{opacity:1;transform:translate(288px,44px) scale(.4)}13%,100%{opacity:0;transform:translate(288px,44px) scale(.4)}}
+@keyframes n1{0%,11.9%{opacity:0}12%,36.9%{opacity:1}37%,100%{opacity:0}}
+@keyframes vai1{0%,25%{opacity:0;transform:translate(0,0) scale(1)}27%{opacity:1}37%{opacity:1;transform:translate(168px,44px) scale(.4)}38%,100%{opacity:0;transform:translate(168px,44px) scale(.4)}}
+@keyframes n2{0%,36.9%{opacity:0}37%,61.9%{opacity:1}62%,100%{opacity:0}}
+@keyframes vai2{0%,50%{opacity:0;transform:translate(0,0) scale(1)}52%{opacity:1}62%{opacity:1;transform:translate(288px,-66px) scale(.4)}63%,100%{opacity:0;transform:translate(288px,-66px) scale(.4)}}
+@keyframes n3{0%,61.9%{opacity:0}62%,86.9%{opacity:1}87%,100%{opacity:0}}
+@keyframes vai3{0%,75%{opacity:0;transform:translate(0,0) scale(1)}77%{opacity:1}87%{opacity:1;transform:translate(168px,-66px) scale(.4)}88%,100%{opacity:0;transform:translate(168px,-66px) scale(.4)}}
+@keyframes n4{0%,86.9%{opacity:0}87%,96.9%{opacity:1}97%,100%{opacity:0}}
+</style>
+<g clip-path="url(#cl)"><rect width="1200" height="300" fill="url(#fd)"/><rect width="1200" height="300" fill="url(#pt)"/>
+<circle cx="880" cy="150" r="260" fill="url(#gl)" style="animation:res 5s ease-in-out infinite"/>
+<g class="e" style="animation-delay:.1s"><text x="60" y="78" class="m" font-size="14" fill="#22d3ee" letter-spacing="3">PROJETO ABERTO · E-COMMERCE</text></g>
+<g class="e" style="animation-delay:.3s"><text x="58" y="146" class="f" font-size="62" font-weight="800" fill="url(#tt)">Ecomify</text></g>
+<g class="e" style="animation-delay:.55s"><text x="60" y="186" class="f" font-size="21" fill="#c9d1d9">Loja virtual com área do cliente e app mobile</text></g>
+<g class="e" style="animation-delay:0.80s"><rect x="60" y="212" width="85" height="26" rx="13" fill="#22d3ee" fill-opacity=".1" stroke="#22d3ee" stroke-opacity=".55"/><text x="102" y="230" text-anchor="middle" class="m" font-size="13" fill="#e6edf3">Next.js</text></g>
+<g class="e" style="animation-delay:0.90s"><rect x="153.8" y="212" width="110" height="26" rx="13" fill="#22d3ee" fill-opacity=".1" stroke="#22d3ee" stroke-opacity=".55"/><text x="209" y="230" text-anchor="middle" class="m" font-size="13" fill="#e6edf3">TypeScript</text></g>
+<g class="e" style="animation-delay:1.00s"><rect x="272.8" y="212" width="93" height="26" rx="13" fill="#22d3ee" fill-opacity=".1" stroke="#22d3ee" stroke-opacity=".55"/><text x="319" y="230" text-anchor="middle" class="m" font-size="13" fill="#e6edf3">Supabase</text></g>
+<g class="e" style="animation-delay:1.10s"><rect x="375.0" y="212" width="76" height="26" rx="13" fill="#22d3ee" fill-opacity=".1" stroke="#22d3ee" stroke-opacity=".55"/><text x="413" y="230" text-anchor="middle" class="m" font-size="13" fill="#e6edf3">Stripe</text></g>
+<g class="e" style="animation-delay:1.20s"><rect x="460.4" y="212" width="60" height="26" rx="13" fill="#22d3ee" fill-opacity=".1" stroke="#22d3ee" stroke-opacity=".55"/><text x="490" y="230" text-anchor="middle" class="m" font-size="13" fill="#e6edf3">Expo</text></g>
+<g style="animation:flut 4s 0.0s ease-in-out infinite"><rect x="700" y="60" width="104" height="92" rx="12" fill="#0d1117" stroke="#22d3ee" stroke-opacity=".8"/><rect x="700" y="60" width="104" height="92" rx="12" fill="#22d3ee" opacity=".08"/><text x="752" y="110" text-anchor="middle" font-size="30">💻</text><rect x="718" y="126" width="68" height="6" rx="3" fill="#30363d"/></g>
+<g style="animation:flut 4s 0.5s ease-in-out infinite"><rect x="820" y="60" width="104" height="92" rx="12" fill="#0d1117" stroke="#a855f7" stroke-opacity=".8"/><rect x="820" y="60" width="104" height="92" rx="12" fill="#a855f7" opacity=".08"/><text x="872" y="110" text-anchor="middle" font-size="30">🎧</text><rect x="838" y="126" width="68" height="6" rx="3" fill="#30363d"/></g>
+<g style="animation:flut 4s 1.0s ease-in-out infinite"><rect x="700" y="170" width="104" height="92" rx="12" fill="#0d1117" stroke="#22d3ee" stroke-opacity=".8"/><rect x="700" y="170" width="104" height="92" rx="12" fill="#22d3ee" opacity=".08"/><text x="752" y="220" text-anchor="middle" font-size="30">⌚</text><rect x="718" y="236" width="68" height="6" rx="3" fill="#30363d"/></g>
+<g style="animation:flut 4s 1.5s ease-in-out infinite"><rect x="820" y="170" width="104" height="92" rx="12" fill="#0d1117" stroke="#a855f7" stroke-opacity=".8"/><rect x="820" y="170" width="104" height="92" rx="12" fill="#a855f7" opacity=".08"/><text x="872" y="220" text-anchor="middle" font-size="30">📱</text><rect x="838" y="236" width="68" height="6" rx="3" fill="#30363d"/></g>
+<g style="animation:chacoalha 3s ease-in-out infinite;transform-origin:1040px 170px"><circle cx="1040" cy="150" r="62" fill="#a855f7" fill-opacity=".1" stroke="#a855f7" stroke-opacity=".5" stroke-dasharray="4 6"/><path d="M1006 128 h12 l10 40 h34 l8 -28 h-48" fill="none" stroke="#22d3ee" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="1034" cy="178" r="5" fill="#22d3ee"/><circle cx="1060" cy="178" r="5" fill="#22d3ee"/></g>
+<circle cx="1074" cy="112" r="15" fill="#a855f7"/>
+<text x="1074" y="117" text-anchor="middle" class="m" font-size="14" font-weight="800" fill="#fff" style="animation:n1 12s infinite;opacity:0">1</text>
+<text x="1074" y="117" text-anchor="middle" class="m" font-size="14" font-weight="800" fill="#fff" style="animation:n2 12s infinite;opacity:0">2</text>
+<text x="1074" y="117" text-anchor="middle" class="m" font-size="14" font-weight="800" fill="#fff" style="animation:n3 12s infinite;opacity:0">3</text>
+<text x="1074" y="117" text-anchor="middle" class="m" font-size="14" font-weight="800" fill="#fff" style="animation:n4 12s infinite;opacity:0">4</text>
+<g style="animation:vai0 12s ease-in infinite;opacity:0"><text x="752" y="116" text-anchor="middle" font-size="24">💻</text></g>
+<g style="animation:vai1 12s ease-in infinite;opacity:0"><text x="872" y="116" text-anchor="middle" font-size="24">🎧</text></g>
+<g style="animation:vai2 12s ease-in infinite;opacity:0"><text x="752" y="226" text-anchor="middle" font-size="24">⌚</text></g>
+<g style="animation:vai3 12s ease-in infinite;opacity:0"><text x="872" y="226" text-anchor="middle" font-size="24">📱</text></g>
+</g><rect x=".75" y=".75" width="1198.5" height="298.5" rx="18" fill="none" stroke="#30363d" stroke-width="1.5"/></svg>
