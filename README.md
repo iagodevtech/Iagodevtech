@@ -88,9 +88,15 @@ Os repositórios desses produtos são privados. Para ver funcionando, peça uma 
 
 ## 🔓 Projetos abertos
 
-- [Tareffy](https://github.com/iagodevtech/Tareffy): gerenciador de tarefas com arrastar e soltar ([ver online](https://iagodevtech.github.io/Tareffy/)).
-- [iago-portfolio](https://github.com/iagodevtech/iago-portfolio): portfólio com curtidas gravadas no Supabase.
-- [ecomify](https://github.com/iagodevtech/ecomify): loja virtual em TypeScript.
+<p align="center">
+  <a href="https://github.com/iagodevtech/Tareffy"><img src="https://raw.githubusercontent.com/iagodevtech/Iagodevtech/readme/assets/projetos/tareffy.svg" width="49%" alt="Tareffy" /></a>
+  <a href="https://github.com/iagodevtech/iago-portfolio"><img src="https://raw.githubusercontent.com/iagodevtech/Iagodevtech/readme/assets/projetos/portfolio.svg" width="49%" alt="iago-portfolio" /></a>
+  <a href="https://github.com/iagodevtech/ecomify"><img src="https://raw.githubusercontent.com/iagodevtech/Iagodevtech/readme/assets/projetos/ecomify.svg" width="49%" alt="Ecomify" /></a>
+</p>
+
+- [Tareffy](https://github.com/iagodevtech/Tareffy): tarefas, projetos e equipes em um Kanban, com React e Supabase ([ver online](https://iagodevtech.github.io/Tareffy/)).
+- [iago-portfolio](https://github.com/iagodevtech/iago-portfolio): portfólio com curtidas gravadas no Supabase ([ver online](https://iagodevtech.github.io/iago-portfolio/)).
+- [ecomify](https://github.com/iagodevtech/ecomify): loja virtual em Next.js com Stripe, área do cliente e app mobile em Expo.
 
 Formado em Análise e Desenvolvimento de Sistemas.
 
