@@ -8,6 +8,7 @@
 @keyframes flutua{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
 @keyframes brilho{0%,100%{opacity:.10}50%{opacity:.22}}
 </style>
+<rect x="0" y="0" width="900" height="470" rx="18" fill="#010409"/>
 <g>
 <rect x="12" y="12" width="432" height="212" rx="16" fill="#0d1117" stroke="#30363d"/>
 <rect x="12" y="12" width="432" height="212" rx="16" fill="#e5402a" style="animation:brilho 4s 0.0s ease-in-out infinite;opacity:.1"/>

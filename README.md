@@ -17,6 +17,11 @@ Desenvolvo sistemas sob medida para indústria, distribuição, comércio e esco
 
 ## 🚀 O que estou construindo
 
+<p align="center"><img src="https://raw.githubusercontent.com/iagodevtech/Iagodevtech/readme/assets/produtos.svg" width="100%" alt="Produtos da Cerne Labs: Cerne ERP, Cerne CRM, Cerne Escola e Área do Cliente" /></p>
+
+<details>
+<summary><b>Ver os produtos em texto</b></summary>
+
 | | Produto | O que faz |
 |:-:|---|---|
 | 🏭 | **Cerne ERP** | Processos do pedido ao caixa: compras, importação, produção, expedição, financeiro e fiscal (NF-e, NFS-e nacional, SEFAZ), com assistente de IA e atendimento por WhatsApp. |
@@ -24,9 +29,15 @@ Desenvolvo sistemas sob medida para indústria, distribuição, comércio e esco
 | 🎓 | **Cerne Escola** | Matrícula, turmas, notas, frequência (inclusive por digital), mensalidades e o portal das famílias, com login por passkey. |
 | 🧭 | **Área do Cliente e Workspace** | Onde os clientes acompanham projeto, pendências, contratos e faturas, e onde a operação acontece: financeiro, metas, cobrança e e-mails automáticos. |
 
+</details>
+
 <p align="center"><img src="https://raw.githubusercontent.com/iagodevtech/Iagodevtech/readme/assets/fluxo.svg" width="100%" alt="Fluxo animado do Cerne ERP: pedido, compras, produção, expedição, NF-e e SEFAZ, financeiro, com a Cerne IA ligada a todas as etapas" /></p>
 
 Os repositórios desses produtos são privados. Para ver funcionando, peça uma demonstração em [cernelabs.com.br](https://cernelabs.com.br).
+
+## 💻 Como o código fica
+
+<p align="center"><img src="https://raw.githubusercontent.com/iagodevtech/Iagodevtech/readme/assets/codigo.svg" width="100%" alt="Editor animado: endpoint FastAPI que fatura o pedido, emite a NF-e na SEFAZ e avisa o cliente pelo WhatsApp" /></p>
 
 ## 🧰 Stack
 
@@ -68,6 +79,10 @@ Os repositórios desses produtos são privados. Para ver funcionando, peça uma 
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/iagodevtech/Iagodevtech/output/pacman-contribution-graph.svg">
   <img width="100%" alt="Pac-Man comendo o gráfico de contribuições" src="https://raw.githubusercontent.com/iagodevtech/Iagodevtech/output/pacman-contribution-graph.svg" />
 </picture>
+
+## 🛤️ Trajetória
+
+<p align="center"><img src="https://raw.githubusercontent.com/iagodevtech/Iagodevtech/readme/assets/trajetoria.svg" width="100%" alt="Trajetória: formação em ADS, projetos abertos, criação da Cerne Labs, Cerne ERP, CRM e Escola, IA nos produtos e, a seguir, produtos SaaS" /></p>
 
 ## 🔓 Projetos abertos
 
