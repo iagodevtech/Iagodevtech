@@ -52,7 +52,7 @@ Os repositórios desses produtos são privados. Para ver funcionando, peça uma 
 
 - **Back-end:** Python, FastAPI, SQLAlchemy, Jinja2, testes com pytest em todos os produtos.
 - **Dados:** PostgreSQL no Supabase (RLS, pg_cron e funções no banco) e SQLite.
-- **Infraestrutura:** Docker e Caddy na Oracle Cloud; Netlify e Cloudflare para o site.
+- **Infraestrutura:** Docker e Caddy num VPS em São Paulo (Hostinger), com HTTPS automático; Netlify e Cloudflare para o site.
 - **Integrações:** NF-e, NFS-e (padrão nacional), SEFAZ, Pix, WhatsApp Cloud API e ERPs de terceiros por GraphQL.
 - **IA no produto:** assistentes com Claude que consultam os dados do sistema e executam ações com permissão.
 - **Segurança desde o início:** CSP restritiva, sessões seguras, limite de tentativas de login e segredos fora do código.
